@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Join an open online conversation about code review bottlenecks, team standards, and AI workflows.">
+  <title>Code Review Bottleneck — Join the conversation</title>
+  <style>
+    :root{color-scheme:dark;--bg:#061126;--ink:#f3f6fc;--muted:#adbed4;--mint:#9ef3ce;--line:#ffffff22}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 5% 10%,#16428788,transparent 58%),radial-gradient(ellipse at 100% 100%,#11455855,transparent 50%);z-index:-1}
+    .wrap{max-width:1260px;margin:auto;padding:36px 48px 28px}.top{display:flex;align-items:center;gap:12px;font-size:.8rem;letter-spacing:.15em;font-weight:650;text-transform:uppercase}.mark{width:26px;height:26px;border:1px solid var(--mint);border-radius:8px;display:grid;place-items:center;color:var(--mint);font-size:14px;letter-spacing:0}
+    main{display:grid;grid-template-columns:1.15fr 1fr;gap:80px;align-items:start;padding:62px 0 42px}.eyebrow{color:var(--mint);font-size:.78rem;letter-spacing:.17em;font-weight:700;text-transform:uppercase;margin:0 0 18px}h1{font-size:clamp(2.7rem,4.7vw,4.5rem);line-height:1.04;letter-spacing:-.055em;margin:0;font-weight:750}h1 span{display:block;color:var(--mint);margin-top:12px}.intro{color:var(--muted);max-width:470px;font-size:1.05rem;margin:24px 0 0}.flow{width:100%;height:100px;margin:12px 0 8px;overflow:visible}.details{border-block:1px solid var(--line);padding:22px 0;display:grid;gap:4px}.date{font-size:1.2rem;font-weight:650}.time{font-size:1.7rem;letter-spacing:-.03em;font-weight:700}.zone,.online{color:var(--muted);font-size:.9rem}.online{margin-top:5px}.topics{display:flex;gap:10px;flex-wrap:wrap;margin:23px 0 0}.topics span{border:1px solid var(--line);border-radius:30px;padding:5px 12px;font-size:.82rem;color:#c5d5e8}
+    .card{background:#102039bb;border:1px solid #ffffff25;border-radius:22px;padding:34px;box-shadow:0 24px 80px #0003}h2{font-size:1.85rem;letter-spacing:-.035em;line-height:1.2;margin:0 0 10px}.card>p{margin:0 0 25px;color:var(--muted);font-size:.94rem}.field{margin-bottom:19px}label{display:block;font-size:.9rem;font-weight:600;margin-bottom:7px}.optional{color:var(--muted);font-weight:400;font-size:.82rem;margin-left:5px}input{display:block;width:100%;padding:13px 14px;font:inherit;line-height:1.4;background:#07152a;border:1px solid #43516a;border-radius:9px;color:var(--ink);min-height:49px}input::placeholder{color:#8193ae}input:focus-visible{outline:2px solid var(--mint);outline-offset:3px}input:user-invalid{border-color:#ffb4b4}.hint{font-size:.79rem;color:var(--muted);margin:7px 0 0}button{width:100%;border:0;border-radius:9px;background:var(--mint);color:#08241c;font:inherit;font-weight:750;padding:15px 20px;cursor:pointer;margin-top:3px}button:hover:not(:disabled){background:#baf9df}button:focus-visible,a:focus-visible{outline:2px solid var(--mint);outline-offset:4px}button:disabled{opacity:.55;cursor:not-allowed}.note{font-size:.8rem;color:var(--muted);margin:14px 0 0}.status{border-top:1px solid var(--line);padding-top:15px;margin-top:18px;font-size:.85rem;color:#c5d5e8}.required-note{font-size:.8rem;color:var(--muted);margin:0 0 20px}
+    .people{padding:27px 0;border-top:1px solid var(--line)}.people h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.16em;color:var(--muted);margin-bottom:20px}.guests{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.person{display:flex;gap:13px;align-items:center}.person img{width:58px;height:58px;object-fit:cover;border-radius:14px;border:1px solid #ffffff30}.person strong{display:block;font-size:.93rem}.person small{display:block;font-size:.78rem;color:var(--muted);line-height:1.5}.footer{border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:.82rem}.footer strong{color:var(--ink);font-weight:500}
+    @media(min-width:1500px){main{padding-top:90px}}@media(max-width:980px){.wrap{padding:28px}main{gap:35px}.card{padding:26px}h1{font-size:3.1rem}.guests{gap:18px}.person{align-items:flex-start}}@media(max-width:720px){.wrap{padding:25px 20px}.top{font-size:.68rem;letter-spacing:.12em}main{grid-template-columns:1fr;padding-top:40px;gap:34px}h1{font-size:clamp(2.8rem,10vw,4.2rem)}.intro{max-width:none}.flow{height:80px}.card{padding:25px 22px}.guests{grid-template-columns:1fr;gap:22px}.person img{width:52px;height:52px}.people{padding-top:24px}.person small{font-size:.85rem}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+    dialog{width:min(540px,calc(100% - 32px));max-height:90vh;overflow:auto;background:#102039;color:var(--ink);border:1px solid #ffffff35;border-radius:22px;padding:32px;box-shadow:0 30px 100px #0008}dialog::backdrop{background:#020a19cc;backdrop-filter:blur(5px)}dialog h2{margin-top:15px}dialog p{color:var(--muted)}.success-icon{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#9ef3ce20;color:var(--mint);font-size:25px}.meeting-summary{border:1px solid var(--line);border-radius:12px;padding:17px;margin:20px 0}.meeting-summary strong{display:block}.meeting-summary p{margin:5px 0;font-size:.92rem}.meeting-summary a{color:var(--mint);overflow-wrap:anywhere}.secondary{display:block;text-align:center;text-decoration:none;background:transparent;border:1px solid #52647e;color:var(--ink);border-radius:9px;padding:12px 16px;font:inherit;font-weight:600;cursor:pointer;margin-top:10px;width:100%}.copy-fallback{margin-top:15px}.copy-fallback label{font-size:.85rem}.copy-fallback textarea{width:100%;min-height:155px;border:1px solid #52647e;background:#07152a;color:var(--ink);border-radius:9px;padding:12px;font:inherit;font-size:.9rem}.dialog-status{font-size:.85rem;min-height:1.6em;margin-bottom:0}#view-confirmation[hidden],#meeting-link[hidden],.copy-fallback[hidden]{display:none}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top"><span class="mark" aria-hidden="true">&lt;&gt;</span>An open online conversation</header>
+    <main>
+      <section aria-labelledby="event-title">
+        <p class="eyebrow">Let’s talk together</p>
+        <h1 id="event-title">Code Review<br>Bottleneck<span>Can AI Help?</span></h1>
+        <p class="intro">Writing code is getting faster. Let’s share experiences on making reviews faster too, reducing subjective debates, and finding where AI can help.</p>
+        <svg class="flow" viewBox="0 0 500 100" fill="none" aria-hidden="true"><defs><linearGradient id="g"><stop stop-color="#3584f9" stop-opacity=".2"/><stop offset=".65" stop-color="#6fe6d5"/><stop offset="1" stop-color="#9ef3ce"/></linearGradient></defs><g stroke="url(#g)" stroke-width="1.3"><path d="M0 10C170 10 170 50 300 50S420 10 500 10"/><path d="M0 25C170 25 170 50 300 50S420 30 500 30"/><path d="M0 40C170 40 170 50 300 50S420 50 500 50"/><path d="M0 60C170 60 170 50 300 50S420 50 500 50"/><path d="M0 75C170 75 170 50 300 50S420 70 500 70"/><path d="M0 90C170 90 170 50 300 50S420 90 500 90"/></g></svg>
+        <div class="details">
+          <div class="date"><time datetime="2026-12-11">Friday, 11 December</time></div>
+          <div class="time"><time datetime="2026-12-11T15:00:00+03:30">3:00</time>–<time datetime="2026-12-11T16:00:00+03:30">4:00 PM</time></div>
+          <div class="zone">Iran Time · UTC+3:30</div>
+          <div class="online">Online · Meeting link in the event description</div>
+        </div>
+        <div class="topics" aria-label="Discussion topics"><span>Review speed</span><span>Team standards</span><span>AI workflows</span></div>
+      </section>
+      <section class="card" aria-labelledby="join-title">
+        <h2 id="join-title">Join the conversation.</h2>
+        <p>Come to listen, share your experience, or ask a question. Everyone is welcome.</p>
+        <p class="required-note">Name and email are required. Everything else is optional.</p>
+        <form id="registration" method="post" accept-charset="UTF-8">
+          <input type="hidden" name="event" value="Code Review Bottleneck — Can AI Help?">
+          <input type="hidden" name="event_time" value="2026-12-11T15:00:00+03:30">
+          <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your full name" maxlength="120" required></div>
+          <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required></div>
+          <div class="field"><label for="linkedin">LinkedIn profile <span class="optional">Optional</span></label><input id="linkedin" name="linkedin" type="url" inputmode="url" autocomplete="url" placeholder="https://www.linkedin.com/in/your-profile" maxlength="500" aria-describedby="linkedin-hint"><p id="linkedin-hint" class="hint">Include the full profile URL, starting with https://.</p></div>
+          <div class="field"><label for="phone">Phone number <span class="optional">Optional</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="e.g. +98 912 123 4567" maxlength="40"></div>
+          <button type="submit" id="submit" disabled>Join the conversation</button>
+          <p class="note">Your details will be shared with the event organizer when you submit.</p>
+          <p class="status" id="form-status" role="status">Registration is not open yet. Please check back soon.</p>
+          <button type="button" class="secondary" id="view-confirmation" hidden>View meeting details</button>
+        </form>
+        <noscript><p class="status">Please enable JavaScript to check registration availability.</p></noscript>
+      </section>
+    </main>
+    <footer class="footer"><strong>A friendly discussion, shaped by everyone who joins.</strong> Bring your questions and experiences.</footer>
+  </div>
+  <dialog id="confirmation" aria-labelledby="confirmation-title" aria-describedby="confirmation-description">
+    <span class="success-icon" aria-hidden="true">✓</span>
+    <h2 id="confirmation-title">You’re registered!</h2>
+    <p id="confirmation-description">Check your email and calendar for the event invitation. You can also save the meeting details below.</p>
+    <div class="meeting-summary">
+      <strong>Code Review Bottleneck — Can AI Help?</strong>
+      <p>Friday, 11 December · 3:00–4:00 PM</p>
+      <p>Iran Time (UTC+3:30) · Online</p>
+      <a id="meeting-link" target="_blank" rel="noopener noreferrer" hidden></a>
+      <p id="missing-link" hidden>Your meeting link is not available yet. Check your invitation or contact the organizer.</p>
+    </div>
+    <button type="button" id="copy-meeting">Copy meeting info</button>
+    <button type="button" class="secondary" id="download-calendar">Add to calendar (.ics)</button>
+    <div class="copy-fallback" id="copy-fallback" hidden><label for="meeting-text">Select and copy these meeting details</label><textarea id="meeting-text" readonly></textarea></div>
+    <p class="dialog-status" id="dialog-status" role="status" aria-live="polite"></p>
+    <button type="button" class="secondary" id="close-confirmation">Done</button>
+  </dialog>
+  <script>
+    // The endpoint accepts JSON and must allow this page's origin via CORS.
+    const FORM_ENDPOINT = 'https://n8n.soupop.ir/webhook/api/event/v1/register';
+    const form = document.getElementById('registration');
+    const button = document.getElementById('submit');
+    const status = document.getElementById('form-status');
+    let configured = false;
+    try {
+      if (FORM_ENDPOINT) {
+        const endpoint = new URL(FORM_ENDPOINT);
+        if (endpoint.protocol !== 'https:' || endpoint.username || endpoint.password) throw new Error('Invalid endpoint');
+        form.action = endpoint.href;
+        configured = true;
+        button.disabled = false;
+        status.hidden = true;
+      }
+    } catch { status.textContent = 'Registration is temporarily unavailable. Please try again later.'; }
+    let submitting = false;
+    let registered = false;
+    let meetingUrl = '';
+    const confirmation = document.getElementById('confirmation');
+    const viewConfirmation = document.getElementById('view-confirmation');
+    const dialogStatus = document.getElementById('dialog-status');
+    function safeMeetingUrl(value) {
+      if (typeof value !== 'string' || /[{}\r\n]/.test(value)) return '';
+      try {
+        const url = new URL(value);
+        return url.protocol === 'https:' && !url.username && !url.password ? url.href : '';
+      } catch { return ''; }
+    }
+    function meetingInfo() {
+      return 'Code Review Bottleneck — Can AI Help?\nFriday, 11 December 2026\n3:00–4:00 PM · Iran Time (UTC+3:30)\nOnline\n' + (meetingUrl || 'Meeting link: check your event invitation.');
+    }
+    function openConfirmation() {
+      if (!confirmation.open) confirmation.showModal();
+    }
+    viewConfirmation.addEventListener('click', openConfirmation);
+    document.getElementById('close-confirmation').addEventListener('click', () => confirmation.close());
+    confirmation.addEventListener('close', () => viewConfirmation.focus());
+    document.getElementById('copy-meeting').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(meetingInfo());
+        dialogStatus.textContent = 'Meeting details copied.';
+        document.getElementById('copy-fallback').hidden = true;
+      } catch {
+        const text = document.getElementById('meeting-text');
+        text.value = meetingInfo();
+        document.getElementById('copy-fallback').hidden = false;
+        text.focus();
+        text.select();
+        dialogStatus.textContent = 'Automatic copying is unavailable. Copy the selected text manually.';
+      }
+    });
+    function escapeCalendar(value) {
+      return value.replace(/\\/g, '\\\\').replace(/\r?\n/g, '\\n').replace(/,/g, '\\,').replace(/;/g, '\\;');
+    }
+    document.getElementById('download-calendar').addEventListener('click', () => {
+      const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+      const lines = [
+        'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Code Review Conversation//EN', 'CALSCALE:GREGORIAN',
+        'BEGIN:VEVENT', 'UID:code-review-bottleneck-20261211@soupop.ir', 'DTSTAMP:' + stamp,
+        'DTSTART:20261211T113000Z', 'DTEND:20261211T123000Z',
+        'SUMMARY:Code Review Bottleneck — Can AI Help?',
+        'DESCRIPTION:' + escapeCalendar('An open online conversation about review speed, team standards, and AI workflows.\n' + (meetingUrl || 'Check your event invitation for the meeting link.')),
+        'LOCATION:' + escapeCalendar(meetingUrl || 'Online'),
+        ...(meetingUrl ? ['URL:' + meetingUrl] : []), 'END:VEVENT', 'END:VCALENDAR'
+      ];
+      // Fold at 70 UTF-8 bytes, below iCalendar's 75-octet line limit.
+      const encoder = new TextEncoder();
+      const folded = lines.map(line => {
+        let output = '', length = 0;
+        for (const char of line) {
+          const bytes = encoder.encode(char).length;
+          if (length + bytes > 70) { output += '\r\n '; length = 1; }
+          output += char; length += bytes;
+        }
+        return output;
+      }).join('\r\n') + '\r\n';
+      const url = URL.createObjectURL(new Blob([folded], { type: 'text/calendar;charset=utf-8' }));
+      const download = document.createElement('a');
+      download.href = url;
+      download.download = 'code-review-bottleneck.ics';
+      document.body.append(download); download.click(); download.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      dialogStatus.textContent = 'Calendar file downloaded. Open it to add the event to your calendar.';
+    });
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      if (!configured || submitting || registered || !form.reportValidity()) return;
+      const values = new FormData(form);
+      const payload = {
+        event: values.get('event'),
+        event_time: values.get('event_time'),
+        name: String(values.get('name') || '').trim(),
+        email: String(values.get('email') || '').trim(),
+        linkedin: String(values.get('linkedin') || '').trim() || null,
+        phone: String(values.get('phone') || '').trim() || null
+      };
+      if (!payload.name) {
+        document.getElementById('name').focus();
+        status.textContent = 'Please enter your full name.';
+        status.hidden = false;
+        return;
+      }
+      submitting = true;
+      button.disabled = true;
+      button.textContent = 'Submitting…';
+      form.setAttribute('aria-busy', 'true');
+      status.textContent = 'Sending your registration…';
+      status.hidden = false;
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 20000);
+      try {
+        const response = await fetch(FORM_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          credentials: 'omit',
+          body: JSON.stringify(payload),
+          signal: controller.signal
+        });
+        if (!response.ok) throw new Error('Registration request was rejected');
+        const result = await response.json();
+        if (!result || typeof result.id !== 'string' || !result.id.trim()) throw new Error('Invalid registration confirmation');
+        meetingUrl = safeMeetingUrl(result.link);
+        const meetingLink = document.getElementById('meeting-link');
+        if (meetingUrl) {
+          meetingLink.href = meetingUrl;
+          meetingLink.textContent = meetingUrl;
+          meetingLink.hidden = false;
+        }
+        document.getElementById('missing-link').hidden = Boolean(meetingUrl);
+        registered = true;
+        button.textContent = 'Registration submitted';
+        status.textContent = 'Registration successful. View your meeting details below.';
+        viewConfirmation.hidden = false;
+        form.reset();
+        openConfirmation();
+      } catch {
+        status.textContent = 'We couldn’t confirm your registration. Your details are still here. Please check your connection and try again, or contact the organizer if you already submitted.';
+        button.textContent = 'Try again';
+      } finally {
+        clearTimeout(timeout);
+        submitting = false;
+        form.removeAttribute('aria-busy');
+        button.disabled = registered;
+      }
+    });
+    window.addEventListener('pageshow', () => {
+      if (configured && !submitting && !registered) { button.disabled = false; button.textContent = 'Join the conversation'; }
+    });
+  </script>
+</body>
+</html>
